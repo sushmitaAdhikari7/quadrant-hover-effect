@@ -1,0 +1,33 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.quadrant {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 26px;
+  transition: all 0.3s ease;
+  cursor: default;
+  border: 1px solid #eee;
+}
+
+.text {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  font-weight: 500;
+}
+
+.quadrant:hover .text {
+  opacity: 1;
+}
